@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.converter {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+}
+
+.converter input,
+.converter select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: none;
+}
+
+.dropdowns {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dropdowns span {
+  font-size: 18px;
+  margin: 0 10px;
+}
+
+h3 span {
+  color: #38bdf8;
+}
+
+.error {
+  color: #f87171;
+}
+.swap-icon {
+  font-size: 20px;
+  color: #facc15;
+  cursor: pointer;
+}
